@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 56" width="1080" height="56" role="img" aria-label="Status: Open to junior roles and internships. Virtual University of Pakistan (UTC+5). Current focus: Node.js, Express, REST APIs and SQL design.">
+  <title>Current status and engineering focus</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-variant-numeric: tabular-nums; }
+    .cell { opacity: 1; }
+    .pulse-ring { opacity: 0; }
+    .cursor { opacity: 1; }
+    @media (prefers-reduced-motion: no-preference) {
+      .cell {
+        opacity: 0;
+        transform: translateY(6px);
+        animation: enter 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .c1 { animation-delay: 40ms; }
+      .c2 { animation-delay: 100ms; }
+      .c3 { animation-delay: 160ms; }
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .cursor {
+        animation: blink 1.4s steps(2, start) infinite;
+      }
+    }
+    @keyframes enter {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0% { opacity: 0.55; transform: scale(1); }
+      70% { opacity: 0; transform: scale(2.4); }
+      100% { opacity: 0; transform: scale(2.4); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="1079" height="55" rx="13.5" fill="#FFFFFF" stroke="#DFE5EE" />
+
+  <!-- Column 1: Availability -->
+  <g class="cell c1">
+    <circle class="pulse-ring" cx="32" cy="28" r="4.5" fill="#16A34A" />
+    <circle cx="32" cy="28" r="4" fill="#16A34A" />
+    <text x="48" y="33" class="sans" font-size="13.5" font-weight="500" fill="#111827">Open to junior roles &amp; internships</text>
+  </g>
+
+  <line x1="316" y1="16" x2="316" y2="40" stroke="#DFE5EE" />
+
+  <!-- Column 2: University & Timezone -->
+  <g class="cell c2">
+    <text x="340" y="33" class="sans" font-size="13.5" font-weight="400" fill="#4B5565">Virtual University of Pakistan</text>
+    <text x="556" y="33" class="mono" font-size="12" font-weight="400" fill="#646E82">PKT · UTC+5</text>
+  </g>
+
+  <line x1="664" y1="16" x2="664" y2="40" stroke="#DFE5EE" />
+
+  <!-- Column 3: Deterministic prompt + focus -->
+  <g class="cell c3">
+    <text x="688" y="32.5" class="mono" font-size="12.5" font-weight="500" fill="#A65E08">&gt;</text>
+    <rect class="cursor" x="698" y="30" width="7" height="2" rx="1" fill="#A65E08" />
+    <text x="716" y="33" class="sans" font-size="13.5" font-weight="400" fill="#111827">Focus: Node.js, Express, REST APIs &amp; SQL</text>
+  </g>
+</svg>
