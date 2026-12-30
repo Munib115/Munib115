@@ -1,22 +1,28 @@
 ![Animated anime-style profile header: Munib, Shinobi of Code, working at a desk overlooking Islamabad at dusk.](assets/header.gif)
 
-I'm Munib, an early-career developer and student at Virtual University of Pakistan. I build web and Android applications, explore practical backend development, and care about performance, usability and technical SEO.
+# Munib Raza | Full-Stack & Android Developer
 
-## Selected work
+I'm Munib (Munib115), an early-career developer and student at Virtual University of Pakistan. I build web applications with React and Next.js, Android apps with Kotlin and Jetpack Compose, and explore backend development with Python, FastAPI, REST APIs and databases. My work focuses on usability, web performance and technical SEO.
 
-**[KuroAnime](https://github.com/Munib115/HIANIME)** · [Android app](https://github.com/Munib115/anime-app-)  
+## Featured software development projects
+
+### [KuroAnime](https://github.com/Munib115/HIANIME) | Anime web platform & [Android app](https://github.com/Munib115/anime-app-)
+
 Anime discovery and viewing interface, with catalog search, user accounts and episode discussions. Vite, FastAPI, SQLite, Supabase · Kotlin and Jetpack Compose on Android.
 
-**Nflix**  
+### Nflix | Movie & TV browsing app
+
 A Netflix-inspired movie and TV browsing project with search, detail pages and a personal watchlist. Next.js and TypeScript. Source repository is private.
 
-**PartLedger · Auto-parts Management System**  
+### PartLedger | Auto-parts inventory & POS management system
+
 An offline desktop inventory and point-of-sale application for auto-parts shops, supporting stock management and daily billing.
 
-**[IlmRaah](https://github.com/Munib115/education)**  
+### [IlmRaah](https://github.com/Munib115/education) | Scholarship discovery platform
+
 Scholarship discovery and student resources, built with Next.js, TypeScript and Supabase.
 
-## My toolkit
+## Programming languages, frameworks & databases
 
 <img src="assets/icons/javascript.svg" width="19" height="19" alt="" /> JavaScript · <img src="assets/icons/typescript.svg" width="19" height="19" alt="" /> TypeScript · <img src="assets/icons/react.svg" width="19" height="19" alt="" /> React · <img src="assets/icons/nextdotjs.svg" width="19" height="19" alt="" /> Next.js
 
@@ -24,8 +30,10 @@ Scholarship discovery and student resources, built with Next.js, TypeScript and 
 
 Python · FastAPI · SQLite
 
-Currently deepening my understanding of Node.js, Express, REST APIs and database design.
+Currently deepening my understanding of Node.js, Express.js, REST API development and SQL database design.
 
 ---
 
-**[Explore my project portfolio ↗](https://porfoliomuni.netlify.app/)** · Based in Pakistan
+## Developer portfolio
+
+**[Explore my web and Android development portfolio](https://porfoliomuni.netlify.app/)** · Based in Pakistan
