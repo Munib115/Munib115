@@ -1,0 +1,2 @@
+Header: original generated anime-inspired illustration with original animation and rasterized Satoshi typography from Fontshare (https://www.fontshare.com/fonts/satoshi). Font files are not included.
+Technology marks: Simple Icons, https://github.com/simple-icons/simple-icons, CC0 project license. Individual marks can remain their owners' trademarks; they are used here only to identify technologies. Colors adjusted for visibility.
