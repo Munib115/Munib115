@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320" role="img" aria-label="Engineering activity: 438 yearly contributions, 415 commits across 20 public repositories, 16-week commit chart and language breakdown.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320" role="img" aria-label="Engineering activity: 439 yearly contributions, 416 commits across 20 public repositories, 16-week commit chart and language breakdown.">
   <title>Engineering activity and language breakdown</title>
   <defs>
     <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
@@ -95,13 +95,13 @@
   <!-- Top Stat Strip -->
   <g class="stat s1">
     <text x="24" y="34" class="sans" font-size="12.5" font-weight="400" fill="#646E82">Contributions (last 12 months)</text>
-    <text x="24" y="68" class="num" font-size="28" font-weight="500" fill="#111827">438</text>
+    <text x="24" y="68" class="num" font-size="28" font-weight="500" fill="#111827">439</text>
     <text x="92" y="67" class="mono" font-size="12" font-weight="400" fill="#A65E08">peak 43/wk</text>
   </g>
 
   <g class="stat s2">
     <text x="284" y="34" class="sans" font-size="12.5" font-weight="400" fill="#646E82">Commits pushed</text>
-    <text x="284" y="68" class="num" font-size="28" font-weight="500" fill="#111827">415</text>
+    <text x="284" y="68" class="num" font-size="28" font-weight="500" fill="#111827">416</text>
     <text x="348" y="67" class="mono" font-size="12" font-weight="400" fill="#646E82">95% of yearly total</text>
   </g>
 
@@ -127,11 +127,11 @@
   <text x="40" y="216" text-anchor="end" class="mono" font-size="11.5" fill="#646E82">25</text>
   <text x="40" y="280" text-anchor="end" class="mono" font-size="11.5" fill="#646E82">0</text>
 
-  <rect class="bar" style="animation-delay:120ms" x="49.0" y="247.8" width="14" height="28.2" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:144ms" x="90.3" y="212.0" width="14" height="64.0" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:168ms" x="131.7" y="263.2" width="14" height="12.8" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:192ms" x="173.0" y="260.6" width="14" height="15.4" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:216ms" x="214.3" y="270.9" width="14" height="5.1" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:240ms" x="255.7" y="165.9" width="14" height="110.1" rx="3" fill="#C97A16" opacity="0.38" /><rect class="bar" style="animation-delay:264ms" x="297.0" y="229.9" width="14" height="46.1" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:288ms" x="338.3" y="224.8" width="14" height="51.2" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:312ms" x="379.7" y="194.1" width="14" height="81.9" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:336ms" x="421.0" y="235.0" width="14" height="41.0" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:360ms" x="462.3" y="268.3" width="14" height="7.7" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:384ms" x="503.7" y="263.2" width="14" height="12.8" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:408ms" x="545.0" y="263.2" width="14" height="12.8" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:432ms" x="586.3" y="270.9" width="14" height="5.1" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:456ms" x="627.7" y="247.8" width="14" height="28.2" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:480ms" x="669.0" y="268.3" width="14" height="7.7" rx="3" fill="#E3E8F0" opacity="0.75" />
+  <rect class="bar" style="animation-delay:120ms" x="49.0" y="247.8" width="14" height="28.2" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:144ms" x="90.3" y="212.0" width="14" height="64.0" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:168ms" x="131.7" y="263.2" width="14" height="12.8" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:192ms" x="173.0" y="260.6" width="14" height="15.4" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:216ms" x="214.3" y="270.9" width="14" height="5.1" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:240ms" x="255.7" y="165.9" width="14" height="110.1" rx="3" fill="#C97A16" opacity="0.38" /><rect class="bar" style="animation-delay:264ms" x="297.0" y="229.9" width="14" height="46.1" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:288ms" x="338.3" y="224.8" width="14" height="51.2" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:312ms" x="379.7" y="194.1" width="14" height="81.9" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:336ms" x="421.0" y="235.0" width="14" height="41.0" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:360ms" x="462.3" y="268.3" width="14" height="7.7" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:384ms" x="503.7" y="263.2" width="14" height="12.8" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:408ms" x="545.0" y="263.2" width="14" height="12.8" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:432ms" x="586.3" y="270.9" width="14" height="5.1" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:456ms" x="627.7" y="247.8" width="14" height="28.2" rx="3" fill="#E3E8F0" opacity="0.75" /><rect class="bar" style="animation-delay:480ms" x="669.0" y="265.8" width="14" height="10.2" rx="3" fill="#E3E8F0" opacity="0.75" />
 
-  <path class="trend-area" d="M 56.0 247.8 C 69.8 235.9, 83.6 212.0, 97.3 212.0 C 111.1 212.0, 124.9 263.2, 138.7 263.2 C 152.4 263.2, 166.2 260.6, 180.0 260.6 C 193.8 260.6, 207.6 270.9, 221.3 270.9 C 235.1 270.9, 248.9 165.9, 262.7 165.9 C 276.4 165.9, 290.2 229.9, 304.0 229.9 C 317.8 229.9, 331.6 229.9, 345.3 224.8 C 359.1 219.7, 372.9 194.1, 386.7 194.1 C 400.4 194.1, 414.2 222.7, 428.0 235.0 C 441.8 247.4, 455.6 268.3, 469.3 268.3 C 483.1 268.3, 496.9 263.2, 510.7 263.2 C 524.4 263.2, 538.2 263.2, 552.0 263.2 C 565.8 263.2, 579.6 270.9, 593.3 270.9 C 607.1 270.9, 620.9 247.8, 634.7 247.8 C 648.4 247.8, 662.2 261.5, 676.0 268.3 L 676.0 276.0 L 56.0 276.0 Z" fill="url(#areaGrad)" />
-  <path class="trend-line" pathLength="1000" d="M 56.0 247.8 C 69.8 235.9, 83.6 212.0, 97.3 212.0 C 111.1 212.0, 124.9 263.2, 138.7 263.2 C 152.4 263.2, 166.2 260.6, 180.0 260.6 C 193.8 260.6, 207.6 270.9, 221.3 270.9 C 235.1 270.9, 248.9 165.9, 262.7 165.9 C 276.4 165.9, 290.2 229.9, 304.0 229.9 C 317.8 229.9, 331.6 229.9, 345.3 224.8 C 359.1 219.7, 372.9 194.1, 386.7 194.1 C 400.4 194.1, 414.2 222.7, 428.0 235.0 C 441.8 247.4, 455.6 268.3, 469.3 268.3 C 483.1 268.3, 496.9 263.2, 510.7 263.2 C 524.4 263.2, 538.2 263.2, 552.0 263.2 C 565.8 263.2, 579.6 270.9, 593.3 270.9 C 607.1 270.9, 620.9 247.8, 634.7 247.8 C 648.4 247.8, 662.2 261.5, 676.0 268.3" fill="none" stroke="#C97A16" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
-  <path class="trace-pulse" pathLength="1000" d="M 56.0 247.8 C 69.8 235.9, 83.6 212.0, 97.3 212.0 C 111.1 212.0, 124.9 263.2, 138.7 263.2 C 152.4 263.2, 166.2 260.6, 180.0 260.6 C 193.8 260.6, 207.6 270.9, 221.3 270.9 C 235.1 270.9, 248.9 165.9, 262.7 165.9 C 276.4 165.9, 290.2 229.9, 304.0 229.9 C 317.8 229.9, 331.6 229.9, 345.3 224.8 C 359.1 219.7, 372.9 194.1, 386.7 194.1 C 400.4 194.1, 414.2 222.7, 428.0 235.0 C 441.8 247.4, 455.6 268.3, 469.3 268.3 C 483.1 268.3, 496.9 263.2, 510.7 263.2 C 524.4 263.2, 538.2 263.2, 552.0 263.2 C 565.8 263.2, 579.6 270.9, 593.3 270.9 C 607.1 270.9, 620.9 247.8, 634.7 247.8 C 648.4 247.8, 662.2 261.5, 676.0 268.3" fill="none" stroke="#8A4B04" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="trend-area" d="M 56.0 247.8 C 69.8 235.9, 83.6 212.0, 97.3 212.0 C 111.1 212.0, 124.9 263.2, 138.7 263.2 C 152.4 263.2, 166.2 260.6, 180.0 260.6 C 193.8 260.6, 207.6 270.9, 221.3 270.9 C 235.1 270.9, 248.9 165.9, 262.7 165.9 C 276.4 165.9, 290.2 229.9, 304.0 229.9 C 317.8 229.9, 331.6 229.9, 345.3 224.8 C 359.1 219.7, 372.9 194.1, 386.7 194.1 C 400.4 194.1, 414.2 222.7, 428.0 235.0 C 441.8 247.4, 455.6 268.3, 469.3 268.3 C 483.1 268.3, 496.9 263.2, 510.7 263.2 C 524.4 263.2, 538.2 263.2, 552.0 263.2 C 565.8 263.2, 579.6 270.9, 593.3 270.9 C 607.1 270.9, 620.9 247.8, 634.7 247.8 C 648.4 247.8, 662.2 259.8, 676.0 265.8 L 676.0 276.0 L 56.0 276.0 Z" fill="url(#areaGrad)" />
+  <path class="trend-line" pathLength="1000" d="M 56.0 247.8 C 69.8 235.9, 83.6 212.0, 97.3 212.0 C 111.1 212.0, 124.9 263.2, 138.7 263.2 C 152.4 263.2, 166.2 260.6, 180.0 260.6 C 193.8 260.6, 207.6 270.9, 221.3 270.9 C 235.1 270.9, 248.9 165.9, 262.7 165.9 C 276.4 165.9, 290.2 229.9, 304.0 229.9 C 317.8 229.9, 331.6 229.9, 345.3 224.8 C 359.1 219.7, 372.9 194.1, 386.7 194.1 C 400.4 194.1, 414.2 222.7, 428.0 235.0 C 441.8 247.4, 455.6 268.3, 469.3 268.3 C 483.1 268.3, 496.9 263.2, 510.7 263.2 C 524.4 263.2, 538.2 263.2, 552.0 263.2 C 565.8 263.2, 579.6 270.9, 593.3 270.9 C 607.1 270.9, 620.9 247.8, 634.7 247.8 C 648.4 247.8, 662.2 259.8, 676.0 265.8" fill="none" stroke="#C97A16" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path class="trace-pulse" pathLength="1000" d="M 56.0 247.8 C 69.8 235.9, 83.6 212.0, 97.3 212.0 C 111.1 212.0, 124.9 263.2, 138.7 263.2 C 152.4 263.2, 166.2 260.6, 180.0 260.6 C 193.8 260.6, 207.6 270.9, 221.3 270.9 C 235.1 270.9, 248.9 165.9, 262.7 165.9 C 276.4 165.9, 290.2 229.9, 304.0 229.9 C 317.8 229.9, 331.6 229.9, 345.3 224.8 C 359.1 219.7, 372.9 194.1, 386.7 194.1 C 400.4 194.1, 414.2 222.7, 428.0 235.0 C 441.8 247.4, 455.6 268.3, 469.3 268.3 C 483.1 268.3, 496.9 263.2, 510.7 263.2 C 524.4 263.2, 538.2 263.2, 552.0 263.2 C 565.8 263.2, 579.6 270.9, 593.3 270.9 C 607.1 270.9, 620.9 247.8, 634.7 247.8 C 648.4 247.8, 662.2 259.8, 676.0 265.8" fill="none" stroke="#8A4B04" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
 
   <!-- Peak marker & latest endpoint -->
   <g class="callout">
@@ -139,8 +139,8 @@
     <rect x="224.7" y="137.9" width="76" height="20" rx="5" fill="#F3F6FA" stroke="#DCE3ED" />
     <text x="262.7" y="151.4" text-anchor="middle" class="mono" font-size="11" fill="#A65E08">Peak · 43</text>
 
-    <circle class="live-endpoint" cx="676.0" cy="268.3" r="4.5" fill="#C97A16" />
-    <circle cx="676.0" cy="268.3" r="3.5" fill="#C97A16" />
+    <circle class="live-endpoint" cx="676.0" cy="265.8" r="4.5" fill="#C97A16" />
+    <circle cx="676.0" cy="265.8" r="3.5" fill="#C97A16" />
   </g>
 
   <text x="56.0" y="298" class="mono" font-size="11.5" fill="#646E82">13 Sep</text>
@@ -155,32 +155,32 @@
   
     <g class="fade" style="animation-delay:220ms">
       <text x="732" y="152" class="sans" font-size="13" font-weight="400" fill="#111827">JavaScript</text>
-      <text x="1056" y="152" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">36.1%</text>
+      <text x="1056" y="152" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">36.0%</text>
       <rect x="732" y="159" width="324" height="6" rx="3" fill="#EEF2F7" />
       <rect class="hbar" style="animation-delay:280ms; transform-origin: 732px 162px;" x="732" y="159" width="324.0" height="6" rx="3" fill="#C97A16" opacity="0.95" />
     </g>
     <g class="fade" style="animation-delay:275ms">
       <text x="732" y="184" class="sans" font-size="13" font-weight="400" fill="#111827">TypeScript</text>
-      <text x="1056" y="184" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">32.8%</text>
+      <text x="1056" y="184" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">32.7%</text>
       <rect x="732" y="191" width="324" height="6" rx="3" fill="#EEF2F7" />
-      <rect class="hbar" style="animation-delay:335ms; transform-origin: 732px 194px;" x="732" y="191" width="294.4" height="6" rx="3" fill="#4B5565" opacity="0.55" />
+      <rect class="hbar" style="animation-delay:335ms; transform-origin: 732px 194px;" x="732" y="191" width="294.3" height="6" rx="3" fill="#4B5565" opacity="0.55" />
     </g>
     <g class="fade" style="animation-delay:330ms">
       <text x="732" y="216" class="sans" font-size="13" font-weight="400" fill="#111827">Python</text>
-      <text x="1056" y="216" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">19.5%</text>
+      <text x="1056" y="216" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">19.8%</text>
       <rect x="732" y="223" width="324" height="6" rx="3" fill="#EEF2F7" />
-      <rect class="hbar" style="animation-delay:390ms; transform-origin: 732px 226px;" x="732" y="223" width="175.0" height="6" rx="3" fill="#646E82" opacity="0.35" />
+      <rect class="hbar" style="animation-delay:390ms; transform-origin: 732px 226px;" x="732" y="223" width="178.2" height="6" rx="3" fill="#646E82" opacity="0.35" />
     </g>
     <g class="fade" style="animation-delay:385ms">
       <text x="732" y="248" class="sans" font-size="13" font-weight="400" fill="#111827">CSS &amp; HTML</text>
-      <text x="1056" y="248" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">7.2%</text>
+      <text x="1056" y="248" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">7.1%</text>
       <rect x="732" y="255" width="324" height="6" rx="3" fill="#EEF2F7" />
-      <rect class="hbar" style="animation-delay:445ms; transform-origin: 732px 258px;" x="732" y="255" width="64.6" height="6" rx="3" fill="#646E82" opacity="0.35" />
+      <rect class="hbar" style="animation-delay:445ms; transform-origin: 732px 258px;" x="732" y="255" width="63.9" height="6" rx="3" fill="#646E82" opacity="0.35" />
     </g>
     <g class="fade" style="animation-delay:440ms">
       <text x="732" y="280" class="sans" font-size="13" font-weight="400" fill="#111827">Kotlin</text>
       <text x="1056" y="280" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#646E82">3.4%</text>
       <rect x="732" y="287" width="324" height="6" rx="3" fill="#EEF2F7" />
-      <rect class="hbar" style="animation-delay:500ms; transform-origin: 732px 290px;" x="732" y="287" width="30.5" height="6" rx="3" fill="#646E82" opacity="0.35" />
+      <rect class="hbar" style="animation-delay:500ms; transform-origin: 732px 290px;" x="732" y="287" width="30.6" height="6" rx="3" fill="#646E82" opacity="0.35" />
     </g>
 </svg>
